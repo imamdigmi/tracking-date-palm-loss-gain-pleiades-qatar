@@ -5,7 +5,8 @@ Pléiades imagery of 36 farms in Qatar (2012-2026). It covers data audit,
 registration, site/observation matrices, event candidates, a semi-synthetic
 benchmark (gate G1) and evaluation on human-labelled real events (gate G2).
 
-Manuscript: not available yet.
+Manuscript: submitted to the *Turkish Journal of Remote Sensing* (TJRS), December 2026.
+Code archive: https://doi.org/10.5281/zenodo.24025692 (all versions on Zenodo).
 
 ## Data availability
 

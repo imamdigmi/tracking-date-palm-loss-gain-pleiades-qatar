@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Code for: Tracking individual date palm loss and gain across 20 Pléiades epochs in Qatar"
-version: 1.0.0
-date-released: 2026-11-07
+version: 1.1.0
+date-released: 2026-12-19
+doi: 10.5281/zenodo.24025692
 license: MIT
 repository-code: "https://github.com/imamdigmi/tracking-date-palm-loss-gain-pleiades-qatar"
 authors:
